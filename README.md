@@ -2,6 +2,11 @@
 
 ---
 
+> [!WARNING]
+> **vue-extended-multiselect is deprecated and is no longer maintained.**
+>
+> No further updates, bug fixes, or security patches will be provided.
+
 ### Brief annotation
 
 **vue-extended-multiselect** is a component that simplifies the customization of the built-in select element. It allows developers to avoid writing excessive CSS rules by using built-in themes and prevents common issues when handling different types of options.

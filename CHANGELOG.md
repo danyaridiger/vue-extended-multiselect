@@ -2,6 +2,8 @@
 
 Current vue-extended-multiselect version: **1.0.5**
 
+Package status: **deprecated and no longer maintained**.
+
 ---
 
 ### 0.0.1 (11.03.2022)

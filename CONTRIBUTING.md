@@ -1,13 +1,10 @@
 # Contributing to vue-extended-multiselect
 
-Thank you for considering contributing! I welcome all forms of contributions, including:
+## Maintenance Status
 
-- 🐛 Bug reports
-- 🚀 Feature requests
-- 📚 Documentation improvements
-- 💻 Code contributions
-- 🧪 Test cases
-- 🔍 Code reviews
+**vue-extended-multiselect** is deprecated and is no longer maintained. No further updates, bug fixes, or security patches will be provided.
+
+The development and contribution instructions below are retained for reference only.
 
 ## Before You Start
 
@@ -66,5 +63,3 @@ Example: `feat(diff): add new component prop "future-prop"`
 - Related issues (use `#123`)
 - Testing performed
 - Screenshots if applicable
-
-## Thanks for contributing! ✨

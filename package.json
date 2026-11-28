@@ -1,7 +1,7 @@
 {
   "name": "vue-extended-multiselect",
   "version": "1.0.5",
-  "description": "Extended multiselect dropdown component for Vue 2 with search, tagging, async options and flexible customization.",
+  "description": "Deprecated and no longer maintained. Extended multiselect dropdown component for Vue 2 with search, tagging, async options and flexible customization.",
   "keywords": [
     "multiselect",
     "select",
